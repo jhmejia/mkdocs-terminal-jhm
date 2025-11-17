@@ -23,7 +23,7 @@ jobs:
           python-version: 3.9
       - run: pip install \
             mkdocs mkdocs-terminal
-      - run: mkdocs gh-deploy mkdocs.yml --force
+      - run: mkdocs gh-deploy --force
  
   deploy_mkdocs:
     needs: build_mkdocs
